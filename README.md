@@ -1,12 +1,17 @@
-# codbex-invoices-data
-Invoices Data
+# <img src="https://www.codbex.com/icon.svg" width="32" style="vertical-align: middle;"> codbex-invoices-data
 
-## Overview
+## 📖 Table of Contents
+* [📦 Data](#-data)
+* [🐳 Local Development with Docker](#-local-development-with-docker)
 
-- Contains a set of units of measures and dimensions to be used by applications.
-- Provides data for [codbex-invoices](https://github.com/codbex/codbex-invoices) module.
+## 📦 Data 
 
-## Local Development with Docker
+* [Purchase Invoice Type](https://github.com/codbex/codbex-invoices-data/tree/main/codbex-invoices-data/purchase-invoice-type)
+* [Purchase Invoice Status](https://github.com/codbex/codbex-invoices-data/tree/main/codbex-invoices-data/purchase-invoice-status)
+* [Sales Invoice Type](https://github.com/codbex/codbex-invoices-data/tree/main/codbex-invoices-data/sales-invoice-type)
+* [Sales Invoice Status](https://github.com/codbex/codbex-invoices-data/tree/main/codbex-invoices-data/sales-invoice-status) 
+
+## 🐳 Local Development with Docker
 
 When running this project inside the codbex Atlas Docker image, you must provide authentication for installing dependencies from GitHub Packages.
 1. Create a GitHub Personal Access Token (PAT) with `read:packages` scope.
